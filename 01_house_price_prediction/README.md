@@ -26,17 +26,17 @@ This project aims to analyze the California housing dataset and develop a regres
 
 ### Dataset Features
 
-| Feature                 | Description |
-| `longitude`             | Geographic longitude of the housing district |
-| `latitude`              | Geographic latitude of the housing district |
-| `housing_median_age`    | Median age of houses in the district |
-| `total_rooms`           | Total number of rooms in the district |
-| `total_bedrooms`        | Total number of bedrooms in the district |
-| `population`            | Total population of the district |
-| `households`            | Total number of households in the district |
-| `median_income`         | Median income of households in the district |
-| `ocean_proximity`       | Category describing the district's proximity to the ocean |
-| `median_house_value`    | Median house value (Target Variable) |
+| Feature- Description |
+| `longitude` - Geographic longitude of the housing district |
+| `latitude` - Geographic latitude of the housing district |
+| `housing_median_age` - Median age of houses in the district |
+| `total_rooms` - Total number of rooms in the district |
+| `total_bedrooms` - Total number of bedrooms in the district |
+| `population` - Total population of the district |
+| `households` - Total number of households in the district |
+| `median_income` - Median income of households in the district |
+| `ocean_proximity` - Category describing the district's proximity to the ocean |
+| `median_house_value` - Median house value (Target Variable) |
 
 ## Technologies and Libraries
 
