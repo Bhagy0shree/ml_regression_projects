@@ -125,8 +125,3 @@ This project is developed as a hands-on learning exercise with reference to the 
 
 [House Price Prediction Using Machine Learning – Siddhardhan](https://www.youtube.com/watch?v=I0-xdYWLLKQ)
 
-GitHub: [Bhagy0shree](https://github.com/Bhagy0shree)
-
----
-
-⭐ This project is part of my Machine Learning and Data Science learning journey.
